@@ -10,6 +10,8 @@ DOMAIN-SUFFIX,qidian.com
 # 微软原版镜像
 DOMAIN,next.itellyou.cn
 # > Vps
+# 美西优化线路
+DOMAIN-SUFFIX,dmit.io
 # 落地机
 DOMAIN-SUFFIX,bagevm.com
 # ssh工具
